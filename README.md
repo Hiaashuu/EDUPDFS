@@ -14,7 +14,7 @@
 
 ## 📖 Overview
 
-`EDUPDFS` hosts encrypted study PDFs, HTML notes, chapter-wise MCQ quizzes, and PYQ mock tests served via **jsDelivr CDN** (`cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main`) and **GitHub Raw** (`raw.githubusercontent.com/Hiaashuu/EduPdfs/main`).
+`EDUPDFS` hosts encrypted study PDFs, HTML notes, chapter-wise MCQ quizzes, and PYQ mock tests served via **jsDelivr CDN** (`cdn.jsdelivr.net/gh/Hiaashuu/EDUPDFS@main`) and **GitHub Raw** (`raw.githubusercontent.com/Hiaashuu/EDUPDFS/main`).
 
 Every push of `.pdf`, `.html`, or `.htm` files to `main` triggers [`.github/workflows/update-manifest.yml`](.github/workflows/update-manifest.yml), which automatically regenerates `files_manifest.json`. The Android app reads `catalog.json` + `files_manifest.json` so empty/reserved folders remain hidden until content is added.
 

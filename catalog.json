@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "sections": [
     {
       "id": "railway_exams",
@@ -1757,122 +1757,6 @@
             }
           ],
           "topics": []
-        },
-        {
-          "id": "rrb_gk_gs",
-          "title_en": "GK & GS Notes",
-          "title_hi": "GK एवं GS नोट्स",
-          "categories": [
-            "Economy",
-            "Polity",
-            "History",
-            "Geography",
-            "Static GK",
-            "Science",
-            "GK"
-          ],
-          "topics": [],
-          "folder_rules": [
-            {
-              "id": "rrb_gk_gs_econ",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/ECONOMY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Economy",
-              "group": "ECONOMY NOTES",
-              "title_prefix_en": "Economy Note",
-              "title_prefix_hi": "अर्थशास्त्र नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "rrb_gk_gs_polity",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/POLITY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Polity",
-              "group": "POLITY NOTES",
-              "title_prefix_en": "Polity Note",
-              "title_prefix_hi": "राजनीति नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "rrb_gk_gs_history",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/HISTORY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "History",
-              "group": "HISTORY NOTES",
-              "title_prefix_en": "History Note",
-              "title_prefix_hi": "इतिहास नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "rrb_gk_gs_geo",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/GEOGRAPHY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Geography",
-              "group": "GEOGRAPHY NOTES",
-              "title_prefix_en": "Geography Note",
-              "title_prefix_hi": "भूगोल नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "rrb_gk_gs_static",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/STATIC",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Static GK",
-              "group": "STATIC GK NOTES",
-              "title_prefix_en": "Static Note",
-              "title_prefix_hi": "स्टैटिक नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "rrb_gk_gs_sci",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/SCIENCE",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Science",
-              "group": "SCIENCE NOTES",
-              "title_prefix_en": "Science Note",
-              "title_prefix_hi": "विज्ञान नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "rrb_gk_gs_gk",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/GK",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "GK",
-              "group": "GENERAL AWARENESS",
-              "title_prefix_en": "GK Note",
-              "title_prefix_hi": "सामान्य ज्ञान नोट्स",
-              "year": "",
-              "encrypted": true
-            }
-          ],
-          "quiz_routes": []
         }
       ],
       "topics": [],
@@ -1917,104 +1801,6 @@
               "year": "",
               "encrypted": true,
               "pattern_hi": "HINDI/{nn}h.pdf"
-            },
-            {
-              "id": "ssc_cgl_common_econ",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/ECONOMY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "ECONOMY NOTES",
-              "title_prefix_en": "Economy Note",
-              "title_prefix_hi": "अर्थशास्त्र नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_cgl_common_polity",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/POLITY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "POLITY NOTES",
-              "title_prefix_en": "Polity Note",
-              "title_prefix_hi": "राजनीति नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_cgl_common_history",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/HISTORY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "HISTORY NOTES",
-              "title_prefix_en": "History Note",
-              "title_prefix_hi": "इतिहास नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_cgl_common_geo",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/GEOGRAPHY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "GEOGRAPHY NOTES",
-              "title_prefix_en": "Geography Note",
-              "title_prefix_hi": "भूगोल नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_cgl_common_static",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/STATIC",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "STATIC GK NOTES",
-              "title_prefix_en": "Static Note",
-              "title_prefix_hi": "स्टैटिक नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_cgl_common_sci",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/SCIENCE",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "SCIENCE NOTES",
-              "title_prefix_en": "Science Note",
-              "title_prefix_hi": "विज्ञान नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_cgl_common_gk",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/GK",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "GENERAL AWARENESS",
-              "title_prefix_en": "GK Note",
-              "title_prefix_hi": "सामान्य ज्ञान नोट्स",
-              "year": "",
-              "encrypted": true
             }
           ],
           "topics": [],
@@ -2040,104 +1826,6 @@
               "year": "2025–26",
               "encrypted": true,
               "pattern_hi": "HINDI/{nn}h.pdf"
-            },
-            {
-              "id": "ssc_chsl_common_econ",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/ECONOMY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "ECONOMY NOTES",
-              "title_prefix_en": "Economy Note",
-              "title_prefix_hi": "अर्थशास्त्र नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_chsl_common_polity",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/POLITY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "POLITY NOTES",
-              "title_prefix_en": "Polity Note",
-              "title_prefix_hi": "राजनीति नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_chsl_common_history",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/HISTORY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "HISTORY NOTES",
-              "title_prefix_en": "History Note",
-              "title_prefix_hi": "इतिहास नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_chsl_common_geo",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/GEOGRAPHY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "GEOGRAPHY NOTES",
-              "title_prefix_en": "Geography Note",
-              "title_prefix_hi": "भूगोल नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_chsl_common_static",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/STATIC",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "STATIC GK NOTES",
-              "title_prefix_en": "Static Note",
-              "title_prefix_hi": "स्टैटिक नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_chsl_common_sci",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/SCIENCE",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "SCIENCE NOTES",
-              "title_prefix_en": "Science Note",
-              "title_prefix_hi": "विज्ञान नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_chsl_common_gk",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/GK",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "GENERAL AWARENESS",
-              "title_prefix_en": "GK Note",
-              "title_prefix_hi": "सामान्य ज्ञान नोट्स",
-              "year": "",
-              "encrypted": true
             }
           ],
           "topics": [],
@@ -2178,109 +1866,9 @@
               "year": "2025–26",
               "encrypted": true,
               "pattern_hi": "HINDI/{nn}h.pdf"
-            },
-            {
-              "id": "ssc_cpo_common_econ",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/ECONOMY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "ECONOMY NOTES",
-              "title_prefix_en": "Economy Note",
-              "title_prefix_hi": "अर्थशास्त्र नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_cpo_common_polity",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/POLITY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "POLITY NOTES",
-              "title_prefix_en": "Polity Note",
-              "title_prefix_hi": "राजनीति नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_cpo_common_history",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/HISTORY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "HISTORY NOTES",
-              "title_prefix_en": "History Note",
-              "title_prefix_hi": "इतिहास नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_cpo_common_geo",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/GEOGRAPHY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "GEOGRAPHY NOTES",
-              "title_prefix_en": "Geography Note",
-              "title_prefix_hi": "भूगोल नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_cpo_common_static",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/STATIC",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "STATIC GK NOTES",
-              "title_prefix_en": "Static Note",
-              "title_prefix_hi": "स्टैटिक नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_cpo_common_sci",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/SCIENCE",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "SCIENCE NOTES",
-              "title_prefix_en": "Science Note",
-              "title_prefix_hi": "विज्ञान नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_cpo_common_gk",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/GK",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "GENERAL AWARENESS",
-              "title_prefix_en": "GK Note",
-              "title_prefix_hi": "सामान्य ज्ञान नोट्स",
-              "year": "",
-              "encrypted": true
             }
           ],
-          "categories": [
-            "Notes"
-          ]
+          "categories": []
         },
         {
           "id": "ssc_mts",
@@ -2300,104 +1888,6 @@
               "year": "2025–26",
               "encrypted": true,
               "pattern_hi": "HINDI/{nn}h.pdf"
-            },
-            {
-              "id": "ssc_mts_common_econ",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/ECONOMY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "ECONOMY NOTES",
-              "title_prefix_en": "Economy Note",
-              "title_prefix_hi": "अर्थशास्त्र नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_mts_common_polity",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/POLITY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "POLITY NOTES",
-              "title_prefix_en": "Polity Note",
-              "title_prefix_hi": "राजनीति नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_mts_common_history",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/HISTORY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "HISTORY NOTES",
-              "title_prefix_en": "History Note",
-              "title_prefix_hi": "इतिहास नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_mts_common_geo",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/GEOGRAPHY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "GEOGRAPHY NOTES",
-              "title_prefix_en": "Geography Note",
-              "title_prefix_hi": "भूगोल नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_mts_common_static",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/STATIC",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "STATIC GK NOTES",
-              "title_prefix_en": "Static Note",
-              "title_prefix_hi": "स्टैटिक नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_mts_common_sci",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/SCIENCE",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "SCIENCE NOTES",
-              "title_prefix_en": "Science Note",
-              "title_prefix_hi": "विज्ञान नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_mts_common_gk",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/GK",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "GENERAL AWARENESS",
-              "title_prefix_en": "GK Note",
-              "title_prefix_hi": "सामान्य ज्ञान नोट्स",
-              "year": "",
-              "encrypted": true
             }
           ],
           "topics": [],
@@ -2411,7 +1901,6 @@
           "title_hi": "स्टेनोग्राफर",
           "categories": [
             "PYQ",
-            "Notes",
             "Practice"
           ],
           "folder_rules": [
@@ -2442,112 +1931,27 @@
               "title_prefix_hi": "स्टैनो PYQ",
               "year": "2024–25",
               "encrypted": true
-            },
-            {
-              "id": "ssc_steno_common_econ",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/ECONOMY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "ECONOMY NOTES",
-              "title_prefix_en": "Economy Note",
-              "title_prefix_hi": "अर्थशास्त्र नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_steno_common_polity",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/POLITY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "POLITY NOTES",
-              "title_prefix_en": "Polity Note",
-              "title_prefix_hi": "राजनीति नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_steno_common_history",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/HISTORY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "HISTORY NOTES",
-              "title_prefix_en": "History Note",
-              "title_prefix_hi": "इतिहास नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_steno_common_geo",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/GEOGRAPHY",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "GEOGRAPHY NOTES",
-              "title_prefix_en": "Geography Note",
-              "title_prefix_hi": "भूगोल नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_steno_common_static",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/STATIC",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "STATIC GK NOTES",
-              "title_prefix_en": "Static Note",
-              "title_prefix_hi": "स्टैटिक नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_steno_common_sci",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/SCIENCE",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "SCIENCE NOTES",
-              "title_prefix_en": "Science Note",
-              "title_prefix_hi": "विज्ञान नोट्स",
-              "year": "",
-              "encrypted": true
-            },
-            {
-              "id": "ssc_steno_common_gk",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/GK",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "HINDI/{nn}h.pdf",
-              "start_index": 1,
-              "max_count": 100,
-              "category": "Notes",
-              "group": "GENERAL AWARENESS",
-              "title_prefix_en": "GK Note",
-              "title_prefix_hi": "सामान्य ज्ञान नोट्स",
-              "year": "",
-              "encrypted": true
             }
           ],
           "topics": []
-        },
+        }
+      ],
+      "topics": [],
+      "folder_rules": []
+    },
+    {
+      "id": "gk_gs_notes",
+      "title_en": "GK / GS Notes",
+      "title_hi": "GK / GS नोट्स",
+      "subtitle_en": "SSC • RRB • UPSC • Banking",
+      "subtitle_hi": "SSC • RRB • UPSC • बैंकिंग",
+      "topics": [],
+      "folder_rules": [],
+      "subsections": [
         {
-          "id": "ssc_notes",
-          "title_en": "Notes",
-          "title_hi": "नोट्स",
+          "id": "gk_gs_ssc",
+          "title_en": "SSC",
+          "title_hi": "SSC",
           "categories": [
             "Economy",
             "Polity",
@@ -2839,15 +2243,181 @@
               "title_prefix_hi": "कम्प्यूटर नोट्स",
               "encrypted": true
             }
-          ]
+          ],
+          "quiz_routes": []
+        },
+        {
+          "id": "gk_gs_rrb",
+          "title_en": "RRB",
+          "title_hi": "RRB",
+          "categories": [
+            "Science",
+            "GK"
+          ],
+          "topics": [],
+          "folder_rules": [
+            {
+              "id": "gk_gs_rrb_sci",
+              "base_path": "EXAMS/RAILWAY/GROUP_D/NOTES/SCIENCE",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "HINDI/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 100,
+              "category": "Science",
+              "group": "SCIENCE NOTES",
+              "title_prefix_en": "Science Note",
+              "title_prefix_hi": "विज्ञान नोट्स",
+              "year": "",
+              "encrypted": true
+            },
+            {
+              "id": "gk_gs_rrb_gd_gk",
+              "base_path": "EXAMS/RAILWAY/GROUP_D/NOTES/GK",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "HINDI/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 100,
+              "category": "GK",
+              "group": "GENERAL AWARENESS",
+              "title_prefix_en": "GK Note",
+              "title_prefix_hi": "सामान्य ज्ञान नोट्स",
+              "year": "",
+              "encrypted": true
+            },
+            {
+              "id": "gk_gs_rrb_ntpc_gk",
+              "base_path": "EXAMS/RAILWAY/NTPC/NOTES/GK",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "HINDI/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 100,
+              "category": "GK",
+              "group": "GENERAL AWARENESS",
+              "title_prefix_en": "GK Note",
+              "title_prefix_hi": "सामान्य ज्ञान नोट्स",
+              "year": "",
+              "encrypted": true
+            }
+          ],
+          "quiz_routes": []
+        },
+        {
+          "id": "gk_gs_upsc",
+          "title_en": "UPSC",
+          "title_hi": "UPSC",
+          "categories": [
+            "Polity",
+            "History",
+            "Geography",
+            "Economy",
+            "Environment"
+          ],
+          "topics": [],
+          "folder_rules": [
+            {
+              "id": "gk_gs_upsc_pol",
+              "base_path": "EXAMS/UPSC/CSE/NOTES/POLITY",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "HINDI/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 100,
+              "category": "Polity",
+              "group": "POLITY",
+              "title_prefix_en": "Polity Note",
+              "title_prefix_hi": "राजनीति नोट्स",
+              "year": "",
+              "encrypted": true
+            },
+            {
+              "id": "gk_gs_upsc_hist",
+              "base_path": "EXAMS/UPSC/CSE/NOTES/HISTORY",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "HINDI/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 100,
+              "category": "History",
+              "group": "HISTORY",
+              "title_prefix_en": "History Note",
+              "title_prefix_hi": "इतिहास नोट्स",
+              "year": "",
+              "encrypted": true
+            },
+            {
+              "id": "gk_gs_upsc_geo",
+              "base_path": "EXAMS/UPSC/CSE/NOTES/GEOGRAPHY",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "HINDI/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 100,
+              "category": "Geography",
+              "group": "GEOGRAPHY",
+              "title_prefix_en": "Geography Note",
+              "title_prefix_hi": "भूगोल नोट्स",
+              "year": "",
+              "encrypted": true
+            },
+            {
+              "id": "gk_gs_upsc_econ",
+              "base_path": "EXAMS/UPSC/CSE/NOTES/ECONOMY",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "HINDI/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 100,
+              "category": "Economy",
+              "group": "ECONOMY",
+              "title_prefix_en": "Economy Note",
+              "title_prefix_hi": "अर्थशास्त्र नोट्स",
+              "year": "",
+              "encrypted": true
+            },
+            {
+              "id": "gk_gs_upsc_env",
+              "base_path": "EXAMS/UPSC/CSE/NOTES/ENVIRONMENT",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "HINDI/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 100,
+              "category": "Environment",
+              "group": "ENVIRONMENT",
+              "title_prefix_en": "Environment Note",
+              "title_prefix_hi": "पर्यावरण नोट्स",
+              "year": "",
+              "encrypted": true
+            }
+          ],
+          "quiz_routes": []
+        },
+        {
+          "id": "gk_gs_banking",
+          "title_en": "Banking",
+          "title_hi": "बैंकिंग",
+          "categories": [
+            "Banking"
+          ],
+          "topics": [],
+          "folder_rules": [
+            {
+              "id": "gk_gs_bank_notes",
+              "base_path": "EXAMS/BANKING/IBPS/NOTES",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "HINDI/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 100,
+              "category": "Banking",
+              "group": "BANKING NOTES",
+              "title_prefix_en": "Banking Note",
+              "title_prefix_hi": "बैंकिंग नोट्स",
+              "year": "",
+              "encrypted": true
+            }
+          ],
+          "quiz_routes": []
         }
-      ],
-      "topics": [],
-      "folder_rules": []
+      ]
     },
     {
       "id": "current_affairs",
-      "title_en": "Current Affairs (Dec 2026)",
+      "title_en": "Current Affairs",
       "title_hi": "करेंट अफेयर्स (दिसंबर 2026)",
       "topics": [
         {

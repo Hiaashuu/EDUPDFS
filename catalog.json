@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "sections": [
     {
       "id": "railway_exams",
@@ -2127,16 +2127,45 @@
               "encrypted": true
             },
             {
-              "id": "ssc_notes_history",
-              "base_path": "EXAMS/SSC/NOTES/GK_GS/HISTORY",
+              "id": "ssc_notes_history_ancient",
+              "base_path": "EXAMS/SSC/NOTES/GK_GS/HISTORY/ANCIENT",
               "pattern_en": "{nn}e.pdf",
               "pattern_hi": "HINDI/{nn}h.pdf",
               "start_index": 1,
               "max_count": 100,
               "category": "History",
-              "group": "HISTORY NOTES",
-              "title_prefix_en": "History Note",
-              "title_prefix_hi": "इतिहास नोट्स",
+              "group": "ANCIENT HISTORY",
+              "title_prefix_en": "Ancient History",
+              "title_prefix_hi": "प्राचीन इतिहास",
+              "year": "",
+              "encrypted": true
+            },
+            {
+              "id": "ssc_notes_history_medieval",
+              "base_path": "EXAMS/SSC/NOTES/GK_GS/HISTORY/MEDIEVAL",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "HINDI/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 100,
+              "category": "History",
+              "group": "MEDIEVAL HISTORY",
+              "title_prefix_en": "Medieval History",
+              "title_prefix_hi": "मध्यकालीन इतिहास",
+              "year": "",
+              "encrypted": true
+            },
+            {
+              "id": "ssc_notes_history_modern",
+              "base_path": "EXAMS/SSC/NOTES/GK_GS/HISTORY/MODERN",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "HINDI/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 100,
+              "category": "History",
+              "group": "MODERN HISTORY",
+              "title_prefix_en": "Modern History",
+              "title_prefix_hi": "आधुनिक इतिहास",
+              "year": "",
               "encrypted": true
             },
             {
